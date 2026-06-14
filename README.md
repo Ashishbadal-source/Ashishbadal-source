@@ -54,15 +54,44 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ashishbadal-source&show_icons=true&theme=tokyonight&count_private=true" width="48%"/>
-  <img src="https://streak-stats.demolab.com?user=Ashishbadal-source&theme=tokyonight&hide_border=true" width="48%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ashishbadal-source&theme=github_dark" width="100%"/>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ashishbadal-source&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%"/>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ashishbadal-source&theme=tokyonight&hide_border=true" width="49%"/>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashishbadal-source&layout=compact&theme=tokyonight&hide_border=true" width="40%"/>
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ashishbadal-source&theme=github_dark&utcOffset=5.5" width="55%"/>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ashishbadal-source&theme=github_dark" width="49%"/>
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ashishbadal-source&theme=github_dark" width="49%"/>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashishbadal-source&theme=tokyo-night&bg_color=0D1117&hide_border=true&area=true&radius=16" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashishbadal-source&theme=react-dark&area=true&hide_border=true" width="100%"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Ashishbadal-source&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%"/>
 </p>
 
 ---
