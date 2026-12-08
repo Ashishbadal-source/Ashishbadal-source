@@ -14,7 +14,7 @@
 
 ## 🌟 About Me
 
-- 🎓 2nd Year B.Tech Student | AI & Data Science (NIT Kurukshetra)  
+- 🎓 3rd Year B.Tech Student | AI & Data Science (NIT Kurukshetra)  
 - 👨‍💻 Passionate about building **web interfaces**, exploring **data analytics**, and **data visualization** with Python  
 - 🧠 Enthusiast in **DSA, Data Mining, Machine Learning & Statistics**  
 - 💡 Ex Summer Intern at Shabhik Technology  
